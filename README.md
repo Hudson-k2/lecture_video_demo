@@ -1,2 +1,2 @@
-# lecture_video_demo
-repo for lecture 
+# lecture demo
+i created this for a demo
